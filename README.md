@@ -138,6 +138,33 @@ En güncel kurulum dosyalarını her zaman [**GitHub Releases**](https://github.
 
 ---
 
+## 🤝 Geliştiriciler & Katkıda Bulunanlar
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/slexstar7730">
+        <img src="https://github.com/slexstar7730.png?size=120" width="64" height="64" style="border-radius:50%" alt="Barkın Akçay" />
+        <br />
+        <strong>Barkın Akçay</strong>
+      </a>
+      <br />
+      <sub>Kurucu & Baş Geliştirici</sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/apps/gemini-code-assist">
+        <img src="https://avatars.githubusercontent.com/in/956858?v=4&s=120" width="64" height="64" style="border-radius:50%" alt="Gemini" />
+        <br />
+        <strong>Gemini</strong>
+      </a>
+      <br />
+      <sub>Yapay Zeka Geliştirme Ortağı</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 <div align="center">
 
 <img src="./assets/icon.png" alt="volym icon" width="64" height="64" />
