@@ -10,7 +10,7 @@
 
 ### **Dört platform. Tek cam pencere.**
 
-**Spotify**, **Apple Music**, **YouTube Music** ve **SoundCloud**'daki tüm beğendiklerin, çalma listelerin, canlı senkronize şarkı sözlerin, **Canlı Jam** odaların ve keşiflerin — tarayıcı açmadan, reklamsız, **macOS** ve **Windows** için tek bir masaüstü uygulamasında.
+**Spotify**, **Apple Music**, **YouTube Music** ve **SoundCloud**'daki tüm beğendiklerin, çalma listelerin, **Audio FX Stüdyosu** (10-Bant EQ · Slowed + Reverb · Nightcore), **Playlist Aktarıcı**, canlı senkronize şarkı sözlerin ve **Canlı Jam** odaların — tarayıcı açmadan, reklamsız, **macOS** ve **Windows** için tek bir masaüstü uygulamasında.
 
 <p align="center">
   <a href="https://github.com/slexstar7730/volym-release/releases/latest">
@@ -54,11 +54,14 @@ Dört ayrı masaüstü uygulaması ve onlarca tarayıcı sekmesi arasında kaybo
 ## 🚀 Öne Çıkan Özellikler
 
 - **🎧 4 Platform Tek Çatıda:** **Spotify**, **Apple Music**, **YouTube Music** ve **SoundCloud** hesaplarınla tek sefer giriş yap; tüm parçalarını aynı kuyrukta ve aynı çalma listelerinde kesintisiz oynat.
+- **🎛️ Audio FX Stüdyosu (`⌘E` / `Ctrl+E`):** **10-Bant Grafik Ekolayzır** (`32 Hz – 16 kHz` canlı frekans eğrisi + 9 hazır stüdyo ön ayarı), **Bass Boost**, **Stüdyo Reverb**, tek tıkla **Slowed + Reverb (`0.86x`)** ve **Nightcore (`1.18x`)** modları, oynatma hızı (`0.75x – 1.50x`) ve ton koruma (*Pitch Lock*).
+- **🔄 Playlist Aktarıcı & Dönüştürücü:** Herhangi bir **Spotify**, **Apple Music**, **YouTube Music** veya **SoundCloud** playlist bağlantısını yapıştırarak oturum açmadan bile anında içe aktar; mevcut listelerini 4 platform arasında akıllı eşleştirmeyle dönüştür veya bağlı bulut hesaplarına taşı.
+- **🌙 Akıllı Uyku Zamanlayıcısı:** **"Şarkı Bitince Durdur"** moduyla çalan parçayı yarıda kesmeden tamamla ya da süreli zamanlayıcıyla son 8 saniyede sesi yumuşakça kısarak uykunu bölmeden durdur.
 - **💬 Canlı Senkronize Şarkı Sözleri (`%70 / %30` Tam Sahne):** **LRCLIB**, **Netease** ve **Lyrics.ovh** destekli 3 katmanlı söz motoru ile şarkı sözlerini anlık senkronize takip et. İstediğin satıra tıklayarak doğrudan o saniyeye sar; kapak fotoğrafından üretilen dinamik renk ambiyansıyla tam ekran sahnenin keyfini çıkar.
 - **👥 Arkadaşlar, Canlı Jam Odaları & Ortak Listeler:** Arkadaşlarının anlık olarak hangi platformda ne dinlediğini gör, **Canlı Jam** odaları kurarak farklı platformlardaki parçaları milisaniye senkronuyla aynı anda dinle ve gerçek zamanlı ortak çalma listeleri oluştur.
 - **💎 Prestij Rozet Koleksiyonu & Wrapped Özeti:** 4 platformdaki toplam dinleme süreni ve favori sanatçılarını **volym Wrapped** ile incele; çok katmanlı parlak mücevher/arma tasarımlı resmi rozetleri profilinde sergile.
 - **✨ Akıllı Mix & Pürüzsüz Crossfade:** Dinleme alışkanlıklarına göre dört servisten harmanlanan **Akıllı Mix** akışı ve şarkılar arası yumuşak ses geçişi (*Crossfade*).
-- **⚡ Native Hız & Akıllı Yerel Önbellek:** macOS'ta **%100 Native SwiftUI** (macOS Tahoe `Liquid Glass` destekli), Windows 10/11'de **Widevine DRM** destekli optimize masaüstü motoru. Kitaplığını yerel diske önbelleğe alır, gereksiz ağ isteği yapmaz ve sekmeler arasında sıfır gecikmeyle gezer.
+- **⚡ v2.0 Performans & Bellek Motoru:** macOS'ta **%100 Native SwiftUI** (macOS Tahoe `Liquid Glass` + CoreAudio `MTAudioProcessingTap` DSP), Windows 10/11'de **Widevine DRM** + WebAudio DSP destekli optimize motor. Çerez kontrollü tembel (lazy) motor başlatma, boşta bekleyen arka plan pencere temizleyici ve sanal liste çizimiyle çok düşük CPU ve RAM kullanımı.
 - **🎮 Discord Rich Presence & Medya Tuşları:** Dinlediğin parçayı albüm kapağı, servis ikonu ve kalan süre çubuğuyla Discord profilinde canlı göster; klavye medya tuşlarıyla her yerden yönet.
 
 ---
@@ -98,14 +101,16 @@ Dört ayrı masaüstü uygulaması ve onlarca tarayıcı sekmesi arasında kaybo
 
 ## ⚡ Karşılaştırma: 4 Ayrı Uygulama vs. `volym`
 
-| Özellik | 4 Ayrı Uygulama / Tarayıcı Sekmesi | **volym** |
+| Özellik | 4 Ayrı Uygulama / Tarayıcı Sekmesi | **volym v2.0** |
 | :--- | :--- | :--- |
 | **4 Platformda Arama** | ❌ Her serviste tek tek arama yapman gerekir | ✅ **Tek arama kutusunda 4 platformdan anında sonuç** |
 | **Karma Çalma Listeleri** | ❌ Servisler birbirinden tamamen kopuktur | ✅ **4 farklı platformun şarkılarını tek listede birleştir** |
+| **Playlist Aktarma & Dönüştürme** | ❌ Ücretli üçüncü parti siteler gerekir | ✅ **Dahili ücretsiz linkten içe aktarma & 4 platform arası dönüştürücü** |
+| **10-Bant EQ, Slowed+Reverb & Nightcore** | ❌ Tarayıcıda yok veya harici ses sürücüsü ister | ✅ **Dahili Audio FX Stüdyosu (EQ, Bass Boost, Reverb, Hız & Ton)** |
 | **Canlı Şarkı Sözleri** | ❌ Platformdan platforma değişen / eksik arayüz | ✅ **3 kaynaklı tam sahne canlı senkronize söz motoru** |
 | **Canlı Jam & Sosyal** | ❌ Yalnızca tek bir platform içinde sınırlı | ✅ **Platformlar arası Canlı Jam, Arkadaşlar ve Ortak Listeler** |
 | **Ses Çakışması & Reklam** | ❌ Sekmeler arası ses karışması ve reklamlar | ✅ **Tek birleşik ses motoru, Crossfade ve reklam atlama** |
-| **Sistem Kaynak Kullanımı** | ❌ 4 ayrı ağır pencere, yüksek RAM tüketimi | ✅ **Tek hafif pencere, akıllı yerel disk önbelleği** |
+| **Sistem Kaynak Kullanımı** | ❌ 4 ayrı ağır pencere, yüksek RAM tüketimi | ✅ **v2.0 bellek motoru, boşta pencere temizleyici ve yerel disk önbelleği** |
 
 ---
 
